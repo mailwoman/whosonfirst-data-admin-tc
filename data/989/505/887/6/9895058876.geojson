@@ -9,7 +9,18 @@
     "geom:bbox":"-72.25206,21.78254,-72.25206,21.78254",
     "geom:latitude":21.78254,
     "geom:longitude":-72.25206,
+    "gn:asciiname":"Providenciales",
+    "gn:country_code":"TC",
+    "gn:dem":18,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703857,
+    "gn:latitude":21.78254,
+    "gn:longitude":-72.25206,
+    "gn:modification_date":"2025-05-25",
+    "gn:name":"Providenciales",
     "gn:population":23769,
+    "gn:timezone":"America/Grand_Turk",
     "iso:country":"TC",
     "mailwoman:sources":[
         {
@@ -30,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678417 (Providenciales and West Caicos), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703857: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703857"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +73,7 @@
         }
     ],
     "wof:id":9895058876,
-    "wof:lastmodified":1795735259,
+    "wof:lastmodified":1795933169,
     "wof:name":"Providenciales",
     "wof:parent_id":85678417,
     "wof:placetype":"locality",
